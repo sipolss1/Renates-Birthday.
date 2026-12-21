@@ -215,37 +215,63 @@ button:hover {
     padding: 35px 15px;
   }
 
+
+/* MEMORIES GALLERY */
+
+.memories {
+  text-align: center;
+  margin: 35px auto;
+  padding: 15px;
+}
+
 .photo-gallery {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    flex-wrap: wrap;
-    margin: 25px auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 15px;
+  max-width: 700px;
+  margin: 20px auto;
 }
 
 .photo-gallery a {
-    display: block;
-    width: 28%;
-    max-width: 220px;
+  display: block;
+  width: 180px;
+  padding: 8px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px #d58bb655;
+  transition: transform 0.25s;
+}
+
+.photo-gallery a:hover {
+  transform: translateY(-5px);
 }
 
 .photo-gallery img {
-    width: 100%;
-    height: 180px;
-    object-fit: contain;
-    background: white;
-    padding: 5px;
-    border-radius: 15px;
-    box-shadow: 0 5px 15px #d58bb655;
-    cursor: pointer;
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.photo-gallery span {
+  display: block;
+  color: #e58bb4;
+  font-size: 18px;
+  margin-top: 4px;
 }
 
 @media (max-width: 600px) {
-    .photo-gallery a {
-        width: 80%;
-        max-width: 280px;
-    }
+  .photo-gallery a {
+    width: 140px;
+  }
+
+  .photo-gallery img {
+    height: 130px;
+  }
 }
+
 
 
