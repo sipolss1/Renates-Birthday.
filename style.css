@@ -215,3 +215,35 @@ button:hover {
     padding: 35px 15px;
   }
 }
+.photo-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 25px auto;
+}
+
+.photo-gallery img {
+    width: 30%;
+    min-width: 150px;
+    max-width: 220px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px #d58bb655;
+    transition: transform 0.3s;
+}
+
+.photo-gallery img:hover {
+    transform: translateY(-5px) rotate(2deg);
+}
+
+@media (max-width: 600px) {
+    .photo-gallery img {
+        width: 80%;
+        max-width: 280px;
+    }
+}
+
