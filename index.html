@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,22 +22,13 @@
 
     <p class="top-text">A LITTLE SOMETHING FOR YOU</p>
 
-    <h1>
-      Happy Birthday,<br>
-      <span>Sweetheart!</span>
-    </h1>
+    <h1>Happy Birthday,<br><span>Sweetheart!</span></h1>
 
-    <p class="subtitle">
-      Made with all my love, just for you, Renate.
-    </p>
+    <p class="subtitle">Made with all my love, just for you, Renate.</p>
 
-    <button id="openButton">
-      Open your surprise ♡
-    </button>
+    <button id="openButton">Open your surprise ♡</button>
 
-    <p class="bottom-text">
-      You deserve all the happiness in the world
-    </p>
+    <p class="bottom-text">You deserve all the happiness in the world</p>
 
   </main>
 
@@ -46,7 +38,7 @@
 
     <p>Every little part of this website was made just for you.</p>
 
-    <!-- MUSIC PLAYER -->
+    <!-- MUSIC -->
 
     <div class="music-card">
 
@@ -57,9 +49,7 @@
         <p>by Lil Peep</p>
       </div>
 
-      <button id="musicButton">
-        Play song ♡
-      </button>
+      <button id="musicButton">Play song ♡</button>
 
     </div>
 
@@ -81,10 +71,7 @@
       <h2>HAPPY BIRTHDAY, SWEETHEART 💌</h2>
 
       <p>
-
-        <strong>
-          HAPPYYY BIRTHDAY, MY SWEET SWEET GIRLL! IT'S YOUR SPECIAL DAY, BABYY! YOU NEED TO ENJOYY THIS DAYY, HEHEHE! IM SOOSOSOSO HAPPYYY, SO I WROTE THIS FOR YOUUUUUUU!
-        </strong>
+        <strong>HAPPYYY BIRTHDAY, MY SWEET SWEET GIRLL! IT'S YOUR SPECIAL DAY, BABYY! YOU NEED TO ENJOYY THIS DAYY, HEHEHE! IM SOOSOSOSO HAPPYYY, SO I WROTE THIS FOR YOUUUUUUU!</strong>
 
         <br><br>
 
@@ -104,22 +91,34 @@
 
       <div class="photo-gallery">
 
-        <a href="https://raw.githubusercontent.com/sipolss1/Renates-Birthday./main/IMG_2718.png" target="_blank" rel="noopener noreferrer">
-          <img src="https://raw.githubusercontent.com/sipolss1/Renates-Birthday./main/IMG_2718.png" alt="Our first memory">
-          <span>♡</span>
-        </a>
+        <img
+          src="https://raw.githubusercontent.com/sipolss1/Renates-Birthday./main/IMG_2718.png"
+          alt="Our memory"
+          onclick="openPhoto(this.src)">
 
-        <a href="https://raw.githubusercontent.com/sipolss1/Renates-Birthday./main/IMG_2890.jpg" target="_blank" rel="noopener noreferrer">
-          <img src="https://raw.githubusercontent.com/sipolss1/Renates-Birthday./main/IMG_2890.jpg" alt="A special memory">
-          <span>♡</span>
-        </a>
+        <img
+          src="https://raw.githubusercontent.com/sipolss1/Renates-Birthday./main/IMG_2890.jpg"
+          alt="Our memory"
+          onclick="openPhoto(this.src)">
 
-        <a href="https://raw.githubusercontent.com/sipolss1/Renates-Birthday./main/image.png" target="_blank" rel="noopener noreferrer">
-          <img src="https://raw.githubusercontent.com/sipolss1/Renates-Birthday./main/image.png" alt="My favourite memory">
-          <span>♡</span>
-        </a>
+        <img
+          src="https://raw.githubusercontent.com/sipolss1/Renates-Birthday./main/image.png"
+          alt="Our memory"
+          onclick="openPhoto(this.src)">
 
       </div>
+
+    </div>
+
+    <!-- FULL-SCREEN PHOTO POPUP -->
+
+    <div id="photoPopup" class="photo-popup" onclick="closePhoto()">
+
+      <span class="close-photo">&times;</span>
+
+      <img id="popupImage" src="" alt="Full-size memory">
+
+      <p>♡ A little memory of us ♡</p>
 
     </div>
 
@@ -129,13 +128,9 @@
 
       <h2>Reasons I love you 💗</h2>
 
-      <p id="reason">
-        Press the button for a little surprise!
-      </p>
+      <p id="reason">Press the button for a little surprise!</p>
 
-      <button id="reasonButton">
-        Give me a reason ♡
-      </button>
+      <button id="reasonButton">Give me a reason ♡</button>
 
     </div>
 
@@ -145,10 +140,7 @@
 
       <h2>One last thing...</h2>
 
-      <p>
-        Happy birthday, my sweetheart.
-        I love you endlessly. ♡
-      </p>
+      <p>Happy birthday, my sweetheart. I love you endlessly. ♡</p>
 
       <div class="big-heart">♥</div>
 
