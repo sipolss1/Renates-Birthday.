@@ -149,21 +149,65 @@ button:hover {
 .letter p {
   line-height: 2;
   margin-top: 20px;
+  overflow-wrap: break-word;
 }
 
-.photo-placeholder {
-  margin-top: 20px;
-  min-height: 180px;
-  display: grid;
-  place-items: center;
-  background: #ffe4ef;
-  border: 2px dashed #e6a1c0;
-  border-radius: 20px;
+/* MEMORIES GALLERY */
+
+.memories {
+  text-align: center;
+  margin: 35px 0;
+  padding: 25px 15px;
+}
+
+.memories > p {
+  margin-bottom: 15px;
+}
+
+.photo-gallery {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 18px;
+  max-width: 650px;
+  margin: 20px auto;
+}
+
+.photo-gallery a {
+  display: block;
+  width: 160px;
+  padding: 8px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px #d58bb655;
+  text-decoration: none;
+  transition: transform 0.25s;
+}
+
+.photo-gallery a:hover {
+  transform: translateY(-5px);
+}
+
+.photo-gallery img {
+  display: block;
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.photo-gallery span {
+  display: block;
+  color: #e58bb4;
+  font-size: 18px;
+  margin-top: 4px;
 }
 
 .reasons p {
   margin: 20px 0;
   min-height: 25px;
+  line-height: 1.8;
 }
 
 .big-heart {
@@ -190,8 +234,12 @@ button:hover {
 }
 
 @keyframes heartbeat {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.15); }
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.15);
+  }
 }
 
 @keyframes floatUp {
@@ -202,9 +250,17 @@ button:hover {
 }
 
 @keyframes appear {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
+
+/* MOBILE */
 
 @media (max-width: 600px) {
   .music-card {
@@ -215,61 +271,31 @@ button:hover {
     padding: 35px 15px;
   }
 
+  .letter,
+  .memories,
+  .reasons,
+  .final {
+    padding: 22px 15px;
+  }
 
-/* MEMORIES GALLERY */
+  .surprise > h2,
+  .letter h2,
+  .memories h2,
+  .reasons h2,
+  .final h2 {
+    font-size: 27px;
+  }
 
-.memories {
-  text-align: center;
-  margin: 35px auto;
-  padding: 15px;
-}
+  .photo-gallery {
+    gap: 12px;
+  }
 
-.photo-gallery {
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  flex-wrap: wrap;
-  gap: 15px;
-  max-width: 700px;
-  margin: 20px auto;
-}
-
-.photo-gallery a {
-  display: block;
-  width: 180px;
-  padding: 8px;
-  background: white;
-  border-radius: 14px;
-  box-shadow: 0 4px 15px #d58bb655;
-  transition: transform 0.25s;
-}
-
-.photo-gallery a:hover {
-  transform: translateY(-5px);
-}
-
-.photo-gallery img {
-  display: block;
-  width: 100%;
-  height: 160px;
-  object-fit: contain;
-  border-radius: 10px;
-}
-
-.photo-gallery span {
-  display: block;
-  color: #e58bb4;
-  font-size: 18px;
-  margin-top: 4px;
-}
-
-@media (max-width: 600px) {
   .photo-gallery a {
-    width: 140px;
+    width: 135px;
   }
 
   .photo-gallery img {
-    height: 130px;
+    height: 120px;
   }
 }
 
