@@ -17,11 +17,9 @@ const youtubePlayer = document.getElementById("youtubePlayer");
 musicButton.addEventListener("click", function () {
   youtubePlayer.classList.toggle("hidden");
 
-  if (youtubePlayer.classList.contains("hidden")) {
-    musicButton.textContent = "Play song ♡";
-  } else {
-    musicButton.textContent = "Hide song ♡";
-  }
+  musicButton.textContent = youtubePlayer.classList.contains("hidden")
+    ? "Play song ♡"
+    : "Hide song ♡";
 });
 
 // REASONS I LOVE YOU
@@ -49,7 +47,7 @@ reasonButton.addEventListener("click", function () {
 
   do {
     randomReason = Math.floor(Math.random() * reasons.length);
-  } while (randomReason === previousReason && reasons.length > 1);
+  } while (randomReason === previousReason);
 
   previousReason = randomReason;
   reasonText.textContent = reasons[randomReason];
@@ -64,16 +62,13 @@ function createHeart() {
 
   heart.classList.add("heart");
   heart.textContent = "♡";
-
   heart.style.left = Math.random() * 100 + "vw";
   heart.style.fontSize = (15 + Math.random() * 25) + "px";
   heart.style.animationDuration = (5 + Math.random() * 5) + "s";
 
   heartsContainer.appendChild(heart);
 
-  setTimeout(function () {
-    heart.remove();
-  }, 10000);
+  setTimeout(() => heart.remove(), 10000);
 }
 
 setInterval(createHeart, 500);
@@ -84,23 +79,30 @@ function openPhoto(src) {
   const popup = document.getElementById("photoPopup");
   const popupImage = document.getElementById("popupImage");
 
-  popupImage.src = src;
-  popup.classList.add("show");
+  if (!popup || !popupImage) {
+    console.error("Photo popup HTML is missing!");
+    return;
+  }
 
+  popupImage.src = src;
+  popup.style.display = "flex";
+  popup.classList.add("show");
   document.body.style.overflow = "hidden";
 }
 
 function closePhoto() {
   const popup = document.getElementById("photoPopup");
 
+  if (!popup) return;
+
   popup.classList.remove("show");
+  popup.style.display = "none";
   document.body.style.overflow = "";
 }
-
-// CLOSE PHOTO WITH ESCAPE KEY
 
 document.addEventListener("keydown", function (event) {
   if (event.key === "Escape") {
     closePhoto();
   }
 });
+
